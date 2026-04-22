@@ -1,0 +1,215 @@
+2026-03-17 23:37:38,808 - db_helper - INFO - Fetching all expenses records
+2026-03-17 23:37:39,639 - db_helper - INFO - Fetching expense for date 2024-08-20
+2026-03-17 23:44:48,280 - db_helper - INFO - Fetching all expenses records
+2026-03-17 23:44:48,636 - db_helper - INFO - Fetching expense for date 2024-08-20
+2026-03-17 23:45:05,756 - db_helper - INFO - Fetching all expenses records
+2026-03-17 23:45:05,950 - db_helper - INFO - Fetching expense for date 2024-08-20
+2026-03-17 23:45:05,972 - db_helper - INFO - Fetching expense summary for 2024-08-01 to 2024-08-05
+2026-03-17 23:48:00,673 - db_helper - INFO - Fetching all expenses records
+2026-03-17 23:48:00,860 - db_helper - INFO - Fetching expense for date 2024-08-20
+2026-03-17 23:48:00,880 - db_helper - INFO - Fetching expense summary for 2024-08-01 to 2024-08-05
+2026-03-17 23:56:09,564 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-17 23:57:07,185 - db_helper - INFO - Deleting expense 2024-08-29
+2026-03-17 23:57:07,227 - db_helper - INFO - Inserting expense 2024-08-29
+2026-03-17 23:57:07,297 - db_helper - INFO - Inserting expense 2024-08-29
+2026-03-18 01:49:25,386 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 01:51:17,580 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 01:51:43,707 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 01:51:49,830 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:02:02,159 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:02:26,550 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:03:45,632 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:05:37,871 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:11:31,269 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:11:39,440 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:13:25,605 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:13:30,381 - db_helper - INFO - Fetching expense for date 2024-08-01
+2026-03-18 02:13:40,408 - db_helper - INFO - Fetching expense for date 2026-03-18
+2026-03-18 02:13:54,899 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:13:59,638 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:14:27,968 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:14:58,008 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:15:03,410 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:16:46,342 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:18:15,273 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:18:33,336 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:20:39,347 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:22:02,468 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:22:47,097 - db_helper - INFO - Fetching expense for date 2026-03-18
+2026-03-18 02:22:55,706 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:23:33,025 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:24:17,639 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:24:55,150 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:26:08,358 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:27:03,066 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:27:10,955 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:28:20,538 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:28:25,064 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:28:36,119 - db_helper - INFO - Fetching expense for date 2024-08-15
+2026-03-18 02:28:44,629 - db_helper - INFO - Fetching expense for date 2026-03-18
+2026-03-18 02:28:53,758 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:30:51,955 - db_helper - INFO - Fetching expense for date 2024-08-28
+2026-03-18 02:31:34,866 - db_helper - INFO - Fetching expense for date 2024-08-15
+2026-03-18 02:31:40,967 - db_helper - INFO - Fetching expense for date 2024-08-02
+2026-03-18 02:32:05,452 - db_helper - INFO - Fetching expense for date 2024-08-02
+2026-03-18 02:32:13,029 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:36:08,528 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:42:02,578 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:42:24,817 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:42:27,010 - db_helper - INFO - Deleting expense 2024-08-29
+2026-03-18 02:42:27,115 - db_helper - INFO - Inserting expense 2024-08-29
+2026-03-18 02:42:27,162 - db_helper - INFO - Inserting expense 2024-08-29
+2026-03-18 02:42:27,185 - db_helper - INFO - Inserting expense 2024-08-29
+2026-03-18 02:43:19,078 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-18 02:43:21,166 - db_helper - INFO - Deleting expense 2024-08-29
+2026-03-18 02:43:21,231 - db_helper - INFO - Inserting expense 2024-08-29
+2026-03-18 02:43:21,263 - db_helper - INFO - Inserting expense 2024-08-29
+2026-03-18 02:43:21,285 - db_helper - INFO - Inserting expense 2024-08-29
+2026-03-18 02:43:21,308 - db_helper - INFO - Inserting expense 2024-08-29
+2026-03-18 02:43:27,903 - db_helper - INFO - Fetching expense for date 2024-08-21
+2026-03-18 02:43:42,869 - db_helper - INFO - Fetching expense for date 2024-08-21
+2026-03-18 02:43:44,973 - db_helper - INFO - Deleting expense 2024-08-21
+2026-03-18 02:43:45,005 - db_helper - INFO - Inserting expense 2024-08-21
+2026-03-18 02:43:49,549 - db_helper - INFO - Fetching expense for date 2024-08-21
+2026-03-19 13:52:20,098 - db_helper - INFO - Fetching expense summary for 2024-08-01 to 2024-08-05
+2026-03-19 13:53:01,294 - db_helper - INFO - Fetching expense summary for 2024-08-01 to 2024-08-05
+2026-03-19 14:01:07,579 - db_helper - INFO - Fetching expense summary for 2024-08-01 to 2024-08-05
+2026-03-19 14:02:53,517 - db_helper - INFO - Fetching expense summary for 2024-08-01 to 2024-08-05
+2026-03-19 14:14:23,579 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:14:42,034 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-19 14:15:10,686 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-19 14:15:49,896 - db_helper - INFO - Fetching expense for date 2024-08-29
+2026-03-19 14:16:24,615 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:17:36,442 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:17:38,518 - db_helper - INFO - Deleting expense 2026-03-19
+2026-03-19 14:17:38,546 - db_helper - INFO - Inserting expense 2026-03-19
+2026-03-19 14:17:38,594 - db_helper - INFO - Inserting expense 2026-03-19
+2026-03-19 14:17:45,609 - db_helper - INFO - Fetching expense for date 2026-03-18
+2026-03-19 14:17:50,221 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:21:36,383 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:21:38,146 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:21:42,077 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:21:44,205 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:21:45,656 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:21:47,715 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:22:10,154 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:22:13,925 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:22:16,011 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:25:40,301 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:25:43,843 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:25:45,926 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:27:01,493 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:27:24,693 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:27:26,819 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:27:38,057 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:27:42,602 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:27:44,665 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:28:12,608 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:28:14,653 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:28:58,757 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:29:01,736 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:29:03,816 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:29:06,011 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:29:08,108 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:29:43,618 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:30:09,428 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:30:12,534 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:30:14,592 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:32:08,455 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:32:11,387 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:32:13,440 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:34:29,806 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:34:33,343 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:34:35,394 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:35:08,349 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:35:10,426 - db_helper - INFO - Deleting expense 2026-03-19
+2026-03-19 14:35:10,498 - db_helper - INFO - Inserting expense 2026-03-19
+2026-03-19 14:35:10,520 - db_helper - INFO - Inserting expense 2026-03-19
+2026-03-19 14:35:10,536 - db_helper - INFO - Inserting expense 2026-03-19
+2026-03-19 14:35:20,367 - db_helper - INFO - Fetching expense for date 2026-03-18
+2026-03-19 14:35:24,299 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:35:32,205 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:35:34,312 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:36:56,066 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:36:59,798 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:37:01,875 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:37:18,649 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:37:21,787 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-19 14:37:23,908 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-19 14:37:38,116 - db_helper - INFO - Fetching expense summary for 2026-03-18 to 2026-03-19
+2026-03-21 23:55:02,169 - db_helper - INFO - Fetching expense for date 2024-08-21
+2026-03-21 23:58:00,189 - db_helper - INFO - Fetching monthly expense data
+2026-03-21 23:58:37,630 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:03:10,121 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:05:52,995 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:05:55,118 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:06:41,327 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:06:43,459 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:07:11,696 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:07:13,806 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:09:27,626 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:09:29,715 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:12:09,843 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:12:11,919 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:12:44,505 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:12:46,615 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:12:48,065 - db_helper - INFO - Fetching expense for date 2026-03-21
+2026-03-22 00:12:50,195 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:13:09,091 - db_helper - INFO - Fetching expense for date 2026-03-19
+2026-03-22 00:13:11,212 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:13:15,911 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:13:18,054 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:14:49,961 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:14:52,027 - db_helper - INFO - Deleting expense 2026-03-20
+2026-03-22 00:14:52,060 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:14:52,124 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:14:52,150 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:14:52,173 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:14:54,259 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:15:02,343 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:15:04,483 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:15:04,633 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:15:05,569 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:15:07,682 - db_helper - INFO - Fetching expense summary for 2026-03-20 to 2026-03-22
+2026-03-22 00:15:09,827 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:15:39,538 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:15:41,656 - db_helper - INFO - Deleting expense 2026-03-20
+2026-03-22 00:15:41,683 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:15:41,704 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:15:41,726 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:15:41,747 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:15:43,829 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:15:47,776 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:15:49,893 - db_helper - INFO - Fetching expense summary for 2026-03-20 to 2026-03-22
+2026-03-22 00:15:52,029 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:16:27,737 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:16:29,847 - db_helper - INFO - Deleting expense 2026-03-20
+2026-03-22 00:16:29,918 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:16:29,938 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:16:29,960 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:16:29,982 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:16:30,002 - db_helper - INFO - Inserting expense 2026-03-20
+2026-03-22 00:16:32,098 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:16:35,567 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:16:37,667 - db_helper - INFO - Fetching expense summary for 2026-03-20 to 2026-03-22
+2026-03-22 00:16:39,813 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:16:56,641 - db_helper - INFO - Fetching expense for date 2026-03-20
+2026-03-22 00:16:58,723 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:17:20,071 - db_helper - INFO - Fetching expense for date 2026-03-29
+2026-03-22 00:17:22,182 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:17:24,408 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:17:26,504 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:17:50,835 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:17:52,908 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:18:29,214 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:18:31,352 - db_helper - INFO - Deleting expense 2026-03-22
+2026-03-22 00:18:31,398 - db_helper - INFO - Inserting expense 2026-03-22
+2026-03-22 00:18:33,480 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:19:11,664 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:19:13,741 - db_helper - INFO - Deleting expense 2026-03-22
+2026-03-22 00:19:13,802 - db_helper - INFO - Inserting expense 2026-03-22
+2026-03-22 00:19:13,822 - db_helper - INFO - Inserting expense 2026-03-22
+2026-03-22 00:19:15,885 - db_helper - INFO - Fetching monthly expense data
+2026-03-22 00:19:18,913 - db_helper - INFO - Fetching expense for date 2026-03-22
+2026-03-22 00:19:21,032 - db_helper - INFO - Fetching expense summary for 2026-03-21 to 2026-03-22
+2026-03-22 00:19:23,106 - db_helper - INFO - Fetching monthly expense data
